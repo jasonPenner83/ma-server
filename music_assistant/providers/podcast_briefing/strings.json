@@ -1,0 +1,31 @@
+{
+  "config_entries": {
+    "playlist_name": {
+      "label": "Playlist name",
+      "description": "The name of the briefing playlist in your library."
+    },
+    "podcast_1": {
+      "label": "First podcast",
+      "description": "The briefing plays the newest episode of each podcast you pick, in this order. Only podcasts in your library can be picked."
+    },
+    "podcast_2": {
+      "label": "Second podcast"
+    },
+    "podcast_3": {
+      "label": "Third podcast"
+    },
+    "podcast_4": {
+      "label": "Fourth podcast"
+    },
+    "podcast_5": {
+      "label": "Fifth podcast"
+    },
+    "max_episode_age": {
+      "label": "Maximum episode age (hours)",
+      "description": "Leave out a podcast whose newest episode is older than this, so a show that did not publish today does not repeat old news."
+    }
+  },
+  "manifest": {
+    "description": "A playlist that always holds the newest episode of each podcast you pick, in your order. Made for a daily news briefing."
+  }
+}

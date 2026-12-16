@@ -1,0 +1,13 @@
+{
+  "type": "plugin",
+  "stage": "beta",
+  "domain": "podcast_briefing",
+  "name": "Podcast Briefing",
+  "description": "A playlist that always holds the newest episode of each podcast you pick, in your order. Made for a daily news briefing.",
+  "codeowners": ["@jasonPenner83"],
+  "requirements": [],
+  "documentation": "https://music-assistant.io/plugins/podcast_briefing/",
+  "multi_instance": true,
+  "builtin": false,
+  "icon": "newspaper-variant-outline"
+}
